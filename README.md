@@ -75,8 +75,10 @@ My goal: **fewer manual steps, faster deployments, and systems that tell you som
 
 ## 📈 Impact
 
-🤖 Automated repetitive operational tasks with **Python**
+- 🤖 Automated repetitive operational tasks with **Python**
 - ☁️ Provisioned and managed **AWS infrastructure with Terraform** and ran workloads
+- ⚙️ Built and maintained **Jenkins CI/CD pipelines** to automate build and deployment
+- 🔔 Set up **monitoring and alerting** across Datadog, Site24x7, and Observe, with on-call routing through Opsgenie
 
 ---
 
