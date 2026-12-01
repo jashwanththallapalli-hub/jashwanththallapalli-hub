@@ -73,7 +73,7 @@ My goal: **fewer manual steps, faster deployments, and systems that tell you som
 
 ---
 
-## 📈 Impact
+## 🏆 Key contributions
 
 - 🤖 Automated repetitive operational tasks with **Python**
 - ☁️ Provisioned and managed **AWS infrastructure with Terraform** and ran workloads
