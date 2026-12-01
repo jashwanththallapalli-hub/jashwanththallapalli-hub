@@ -59,20 +59,6 @@ My goal: **fewer manual steps, faster deployments, and systems that tell you som
 
 ---
 
-## ⚙️ How I work
-
-```mermaid
-flowchart LR
-    A[Code commit] --> B[Jenkins pipeline<br/>build · test · scan]
-    B --> C[Docker image]
-    C --> D[Terraform-managed<br/>AWS infrastructure]
-    D --> E[Kubernetes<br/>deployment]
-    E --> F[Datadog · Site24x7 · Observe<br/>monitoring]
-    F --> G[Opsgenie<br/>alerts & on-call]
-    G -.->|learn & improve| A
-```
-
----
 
 ## 🎯 What I do
 
