@@ -111,7 +111,7 @@ My goal: **fewer manual steps, faster deployments, and systems that tell you som
 
 - 🎯 **SRE practices:** SLIs, SLOs, error budgets, and blameless postmortems
 - 🏗️ **Platform engineering:** GitOps with ArgoCD, Helm, and internal developer tooling
-- 📜 **Certifications:** AWS and Kubernetes (CKA)
+
 
 ---
 
