@@ -75,11 +75,8 @@ My goal: **fewer manual steps, faster deployments, and systems that tell you som
 
 ## 📈 Impact
 
-<!-- Replace these with your REAL numbers. Recruiters remember results. -->
-- ⏱️ Reduced **[task / deployment]** time from **[X]** to **[Y]** by **[what you did]**
-- 🔔 Improved alerting by **[what you changed]**, cutting **[noise / MTTR]** by **[%]**
-- 🤖 Automated **[process]** with Python, saving about **[N hours/week]**
-- ☁️ Managed **[N]** services / environments on AWS
+🤖 Automated repetitive operational tasks with **Python**
+- ☁️ Provisioned and managed **AWS infrastructure with Terraform** and ran workloads
 
 ---
 
