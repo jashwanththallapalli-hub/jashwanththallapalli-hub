@@ -8,19 +8,18 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:jashwanththallapalli@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="tel:+919398072282"><img src="https://img.shields.io/badge/Phone-%2B91_93980_72282-25D366?style=for-the-badge&logo=googlephone&logoColor=white" alt="Phone"/></a>
   <img src="https://img.shields.io/badge/Open_to-DevOps_%7C_SRE_%7C_Platform_roles-2EA44F?style=for-the-badge" alt="Open to work"/>
 </p>
 
 <p align="center">
-  📍 Bangalore, India &nbsp;•&nbsp; 💼 2 years of experience &nbsp;•&nbsp; ☁️ Cloud &amp; Reliability focused
+  📍 Bengaluru, India &nbsp;•&nbsp; 💼 2+ years of experience &nbsp;•&nbsp; ☁️ Cloud &amp; Reliability focused
 </p>
 
 ---
 
 ## 👨‍💻 About me
 
-I'm a **DevOps / Cloud Engineer** with 2 years of hands-on experience running production workloads on **AWS** and **Kubernetes**. I build **CI/CD pipelines**, provision infrastructure with **Terraform**, set up **observability and alerting**, and respond to incidents, then I use **Python** to automate whatever is repetitive or error-prone.
+I'm a **DevOps Engineer** with **2+ years of hands-on experience** in **CI/CD automation**, **container orchestration** (**Docker** & **Kubernetes**), **cloud infrastructure** (**AWS** & **Terraform**), and **deployment reliability**.
 
 My goal: **fewer manual steps, faster deployments, and systems that tell you something is wrong before your users do.**
 
@@ -34,6 +33,8 @@ My goal: **fewer manual steps, faster deployments, and systems that tell you som
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+**IaC & Config:** Terraform · Ansible
+
 **Containers & Orchestration**
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -45,12 +46,16 @@ My goal: **fewer manual steps, faster deployments, and systems that tell you som
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+**Pipelines:** GitHub Actions · Jenkins
+
 **Monitoring, Observability & Incident Management**
 
 ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
 ![Site24x7](https://img.shields.io/badge/Site24x7-E4002B?style=for-the-badge)
 ![Observe](https://img.shields.io/badge/Observe-1F6FEB?style=for-the-badge)
 ![Opsgenie](https://img.shields.io/badge/Opsgenie-172B4D?style=for-the-badge&logo=opsgenie&logoColor=white)
+
+**Metrics & Dashboards:** Prometheus · Grafana
 
 **Automation & Scripting**
 
@@ -130,7 +135,6 @@ I'm open to **DevOps, Cloud, SRE, and Platform Engineering** roles.
 <p align="left">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:jashwanththallapalli@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="tel:+919398072282"><img src="https://img.shields.io/badge/Phone-%2B91_93980_72282-25D366?style=flat-square&logo=googlephone&logoColor=white" alt="Phone"/></a>
 </p>
 
 <p align="center"><sub>⭐ Thanks for stopping by!</sub></p>
