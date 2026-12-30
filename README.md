@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://linkedin.com/in/thallapalli-jashwanth-48b257329"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:jashwanththallapalli@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Open_to-DevOps_%7C_SRE_%7C_Platform_roles-2EA44F?style=for-the-badge" alt="Open to work"/>
 </p>
@@ -33,7 +33,7 @@ My goal: **fewer manual steps, faster deployments, and systems that tell you som
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-**IaC & Config:** Terraform · Ansible
+**AWS Services:** VPC · EC2 · IAM · S3 · CloudWatch
 
 **Containers & Orchestration**
 
@@ -52,10 +52,10 @@ My goal: **fewer manual steps, faster deployments, and systems that tell you som
 
 ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
 ![Site24x7](https://img.shields.io/badge/Site24x7-E4002B?style=for-the-badge)
-![Observe](https://img.shields.io/badge/Observe-1F6FEB?style=for-the-badge)
-![Opsgenie](https://img.shields.io/badge/Opsgenie-172B4D?style=for-the-badge&logo=opsgenie&logoColor=white)
+![AWS CloudWatch](https://img.shields.io/badge/AWS_CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white)
+![incident.io](https://img.shields.io/badge/incident.io-F25533?style=for-the-badge)
 
-**Metrics & Dashboards:** Prometheus · Grafana
+**Metrics, Dashboards & Incident Response:** Prometheus · Grafana · incident.io · Xurrent IMR · Splunk On-Call
 
 **Automation & Scripting**
 
@@ -72,8 +72,8 @@ My goal: **fewer manual steps, faster deployments, and systems that tell you som
 | 🔁 **CI/CD** | Design and maintain Jenkins pipelines from commit to deployment |
 | ☁️ **Infrastructure as Code** | Provision and manage AWS resources with Terraform |
 | ☸️ **Kubernetes** | Deploy, scale, and troubleshoot containerized workloads |
-| 📊 **Observability** | Dashboards, monitors, and alerts across Datadog, Site24x7, and Observe |
-| 🚨 **Incident response** | On-call with Opsgenie, root-cause analysis, and postmortems |
+| 📊 **Observability** | Dashboards, monitors, and alerts across Datadog, AWS CloudWatch, Site24x7, Prometheus, and Grafana |
+| 🚨 **Incident response** | On-call management, root-cause analysis, and postmortems using incident.io, Xurrent IMR, and Splunk On-Call |
 | 🐍 **Automation** | Python scripts that remove manual operational toil |
 
 ---
@@ -83,7 +83,7 @@ My goal: **fewer manual steps, faster deployments, and systems that tell you som
 - 🤖 Automated repetitive operational tasks with **Python**
 - ☁️ Provisioned and managed **AWS infrastructure with Terraform** and ran workloads
 - ⚙️ Built and maintained **Jenkins CI/CD pipelines** to automate build and deployment
-- 🔔 Set up **monitoring and alerting** across Datadog, Site24x7, and Observe, with on-call routing through Opsgenie
+- 🔔 Set up **monitoring and alerting** across Datadog, AWS CloudWatch, Site24x7, Prometheus, and Grafana, with incident response and on-call workflows through incident.io, Xurrent IMR, and Splunk On-Call
 
 ---
 
@@ -133,7 +133,7 @@ My goal: **fewer manual steps, faster deployments, and systems that tell you som
 I'm open to **DevOps, Cloud, SRE, and Platform Engineering** roles.
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://linkedin.com/in/thallapalli-jashwanth-48b257329"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:jashwanththallapalli@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
